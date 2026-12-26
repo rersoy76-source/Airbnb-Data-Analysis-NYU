@@ -2,6 +2,17 @@
 
 Workintech Sprint 206 · BigQuery GoogleSQL · Data Studio
 
+[**Explore the interactive dashboard**](https://datastudio.google.com/reporting/9f941cf5-729c-4bf7-86dd-7bad688367e6/page/km4FG) · [**View the PDF**](dashboard/Airbnb-Dashboard.pdf)
+
+[![Airbnb dashboard with listing count, average price, unavailable share, value ratings and four charts](dashboard/Airbnb-Preview.jpg)](https://datastudio.google.com/reporting/9f941cf5-729c-4bf7-86dd-7bad688367e6/page/km4FG)
+
+### Reading the charts
+
+- **Top left · Availability.** More nights were available toward January. The calendar alone cannot separate seasonal demand from booking lead time.
+- **Top right · Pricing.** Daily averages briefly exceeded 170 around Christmas and New Year while the December average was 159.22.
+- **Bottom left · Value for money.** Excellent-rated listings averaged 140.02 compared with 173.60 for the Good group. The lower-priced group also had fewer available nights as a share of its calendar.
+- **Bottom right · Response time.** Listings with replies within an hour had the highest unavailable share. Test whether faster replies improve confirmed bookings before attributing the difference to response speed.
+
 ## What distinguishes listings with less calendar availability?
 
 Across 500 listings and 72,101 listing-days, 75.68% of observed dates were unavailable. A blocked night and a booked night can both appear as unavailable. The calendar cannot establish occupancy, revenue or booking counts.
@@ -22,8 +33,6 @@ Test quicker replies and clearer value propositions with comparable listings. Me
 1. Use the supplied listing and calendar tables in an EU BigQuery dataset. Replace the project and dataset prefix in the SQL if needed. Run files in numerical order. File 02 creates a new table and deliberately fails if it already exists.
 2. Export the final query to Google Sheets and connect the worksheet to Data Studio. Set date to Date and the score, price and flag to numeric fields. Verify decimal parsing against BigQuery.
 3. Use distinct listing count, average price, average unavailable flag formatted as percent and average value rating as scorecards. Plot daily price and unavailability separately. Compare unavailability by response time and review segment.
-
-[Open the dashboard](https://datastudio.google.com/reporting/9f941cf5-729c-4bf7-86dd-7bad688367e6/page/km4FG) (Google access may be required).
 
 ## Scope and limitations
 
